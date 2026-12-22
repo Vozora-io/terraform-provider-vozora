@@ -4,8 +4,7 @@ Manages a Vozora account from Terraform or OpenTofu: servers, SSH keys, firewall
 volumes, DNS and object storage. It is a client of the [Vozora API](https://www.vozora.io/docs/api);
 every resource is one or two of that API's endpoints.
 
-Not yet published to the Terraform Registry. Until it is, build it and point Terraform at the binary
-(see "Building and trying it").
+It is on the Terraform Registry as `vozora-io/vozora`: `terraform init` installs it.
 
 ## Using it
 
@@ -19,7 +18,7 @@ export VOZORA_API_KEY="voz_..."
 ```hcl
 terraform {
   required_providers {
-    vozora = { source = "vozora-io/vozora" }
+    vozora = { source = "vozora-io/vozora", version = "~> 0.1" }
   }
 }
 

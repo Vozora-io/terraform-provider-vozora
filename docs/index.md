@@ -14,7 +14,7 @@ Manage a Vozora account: servers, SSH keys, firewalls, private networks, volumes
 ```terraform
 terraform {
   required_providers {
-    vozora = { source = "vozora-io/vozora" }
+    vozora = { source = "vozora-io/vozora", version = "~> 0.1" }
   }
 }
 
